@@ -1,0 +1,15 @@
+.todoitem {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.todoitem input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.todoitem label {
+  flex: 1;
+  margin: 0;
+}

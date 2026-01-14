@@ -1,0 +1,12 @@
+.todolist {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.todolist h2 {
+  margin-top: 0;
+}
